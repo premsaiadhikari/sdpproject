@@ -37,7 +37,7 @@
 
 /* Hero Section */
 .hero-section {
-  background: url('../images/agri.jpg') center/cover no-repeat;
+  background: url('./agri.jpeg') center/cover no-repeat;
   color: #aef03b;
   text-align: center;
   padding: 100px 20px;

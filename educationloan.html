@@ -15,17 +15,17 @@
 
     <ul>
       <li><a href="exp.html">Home</a></li>
-        <li><a href="homeloans.html">Home Loan</a></li>
+        <li><a href="homeloan.html">Home Loans</a></li>
         <li><a href="bikeloan.html">Bike Loan</a></li>
         <li><a href="agriculture.html">Agriculture Loan</a></li>
         <li><a href="education.html">Education Loan</a></li>
         <li><a href="goldloan.html">Gold Loan</a></li>
-        
+       
        
     </ul>
   </div>
   <div class="hero">
-  <img src="../images/pexels-olia-danilevich-8093039.jpg" ></img>
+  <img src="./pexels-olia-danilevich-8093039.jpg" ></img>
 </div>
 </header>
 
@@ -119,6 +119,20 @@
     </form>
   </section>
 </div>
+<script>
+  function calculateEMI() {
+  let loanAmount = document.getElementById("amount").value;
+  let years = document.getElementById("years").value;
+
+  let totalMonths = years * 12;
+
+  let emi = loanAmount / totalMonths;
+
+  document.getElementById("result").innerText =
+    "Monthly EMI: ₹" + emi.toFixed(2);
+}
+
+</script>
 
 <footer>
   © 2025 APS Bank — All Rights Reserved
